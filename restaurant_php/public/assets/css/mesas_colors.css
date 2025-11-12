@@ -1,0 +1,13 @@
+.grid-mesas{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.mesa-card{display:block;padding:12px;border:1px solid #2b3d55;border-radius:12px;background:#0f1520;color:#e6f1ff;text-decoration:none;transition:transform .1s ease, box-shadow .1s ease}
+.mesa-card:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.mesa-card .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.mesa-card .bottom{display:flex;justify-content:space-between;align-items:center}
+.badge{padding:4px 10px;border-radius:999px;border:1px solid;display:inline-block;font-size:12px}
+.muted{opacity:.7}
+.mesa-card.libre{background:#0f1520;border-color:#2b3d55}
+.badge.b-libre{border-color:#34d399;color:#34d399;background:rgba(52,211,153,.1)}
+.mesa-card.en-cocina{background:#0f2a22;border-color:#1f8a66}
+.badge.b-prep{border-color:#34d399;color:#34d399;background:rgba(52,211,153,.12)}
+.mesa-card.listo{background:#0b2341;border-color:#2563eb}
+.badge.b-listo{border-color:#60a5fa;color:#93c5fd;background:rgba(96,165,250,.1)}

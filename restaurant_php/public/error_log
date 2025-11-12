@@ -1,0 +1,166 @@
+[08-Oct-2025 16:38:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function append() in /home/innovat1/public_html/restobar/restaurant_php/public/pagar.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/pagar.php on line 28
+[11-Oct-2025 05:04:06 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'activo' in 'where clause' in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php:5
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php(5): PDO->query()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php on line 5
+[11-Oct-2025 05:04:18 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'activo' in 'where clause' in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php:5
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php(5): PDO->query()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php on line 5
+[11-Oct-2025 05:04:58 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'activo' in 'where clause' in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php:5
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php(5): PDO->query()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php on line 5
+[11-Oct-2025 05:05:50 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'activo' in 'where clause' in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php:5
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php(5): PDO->query()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php on line 5
+[11-Oct-2025 05:08:03 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'activo' in 'where clause' in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php:5
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php(5): PDO->query()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php on line 5
+[11-Oct-2025 05:13:00 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1364 Field 'n_mesas' doesn't have a default value in /home/innovat1/public_html/restobar/restaurant_php/public/salas.php:20
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/salas.php(20): PDOStatement->execute()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/salas.php on line 20
+[11-Oct-2025 06:07:26 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "FASTFOOD" in /home/innovat1/public_html/restobar/restaurant_php/inc/header.php:10
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/productos.php(34): include()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/inc/header.php on line 10
+[11-Oct-2025 06:07:32 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "FASTFOOD" in /home/innovat1/public_html/restobar/restaurant_php/inc/header.php:10
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/productos.php(34): include()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/inc/header.php on line 10
+[11-Oct-2025 03:47:40 America/Lima] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'pagado_en' in 'where clause' in /home/innovat1/public_html/restobar/restaurant_php/public/exportar_pdf.php:20
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/exportar_pdf.php(20): PDOStatement->execute()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/exportar_pdf.php on line 20
+[11-Oct-2025 03:48:03 America/Lima] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'pagado_en' in 'where clause' in /home/innovat1/public_html/restobar/restaurant_php/public/exportar_pdf.php:20
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/exportar_pdf.php(20): PDOStatement->execute()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/exportar_pdf.php on line 20
+[11-Oct-2025 03:48:06 America/Lima] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'pagado_en' in 'where clause' in /home/innovat1/public_html/restobar/restaurant_php/public/exportar_pdf.php:20
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/exportar_pdf.php(20): PDOStatement->execute()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/exportar_pdf.php on line 20
+[11-Oct-2025 03:48:12 America/Lima] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'pagado_en' in 'where clause' in /home/innovat1/public_html/restobar/restaurant_php/public/exportar_pdf.php:20
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/exportar_pdf.php(20): PDOStatement->execute()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/exportar_pdf.php on line 20
+[11-Oct-2025 03:50:09 America/Lima] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'pagado_en' in 'where clause' in /home/innovat1/public_html/restobar/restaurant_php/public/exportar_pdf.php:20
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/exportar_pdf.php(20): PDOStatement->execute()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/exportar_pdf.php on line 20
+[16-Oct-2025 04:07:23 UTC] PHP Warning:  Undefined variable $sala_id in /home/innovat1/public_html/restobar/restaurant_php/public/pedidos.php on line 146
+[16-Oct-2025 04:07:27 UTC] PHP Warning:  Undefined variable $sala_id in /home/innovat1/public_html/restobar/restaurant_php/public/pedidos.php on line 146
+[16-Oct-2025 04:07:59 UTC] PHP Warning:  Undefined variable $sala_id in /home/innovat1/public_html/restobar/restaurant_php/public/pedidos.php on line 146
+[16-Oct-2025 04:08:02 UTC] PHP Warning:  Undefined variable $sala_id in /home/innovat1/public_html/restobar/restaurant_php/public/pedidos.php on line 146
+[16-Oct-2025 04:11:32 UTC] PHP Fatal error:  Cannot redeclare e() (previously declared in /home/innovat1/public_html/restobar/restaurant_php/public/pedidos.php:9) in /home/innovat1/public_html/restobar/restaurant_php/inc/helpers.php on line 21
+[17-Oct-2025 20:06:10 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'habilitado' in 'field list' in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php:8
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php(8): PDO->query()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php on line 8
+[17-Oct-2025 20:06:18 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'habilitado' in 'field list' in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php:8
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php(8): PDO->query()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php on line 8
+[17-Oct-2025 20:06:29 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'habilitado' in 'field list' in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php:8
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php(8): PDO->query()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php on line 8
+[17-Oct-2025 20:09:10 UTC] PHP Fatal error:  Cannot redeclare e() (previously declared in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php:9) in /home/innovat1/public_html/restobar/restaurant_php/inc/helpers.php on line 21
+[18-Oct-2025 05:35:35 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, string given in /home/innovat1/public_html/restobar/restaurant_php/public/pagar.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/pagar.php on line 19
+[18-Oct-2025 05:35:39 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, string given in /home/innovat1/public_html/restobar/restaurant_php/public/pagar.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/pagar.php on line 19
+[18-Oct-2025 06:06:53 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'estado' in 'where clause' in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php:9
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php(9): PDO->query()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php on line 9
+[18-Oct-2025 06:06:56 UTC] PHP Warning:  Undefined array key "estado" in /home/innovat1/public_html/restobar/restaurant_php/public/salas.php on line 59
+[18-Oct-2025 06:06:56 UTC] PHP Warning:  Undefined array key "estado" in /home/innovat1/public_html/restobar/restaurant_php/public/salas.php on line 60
+[18-Oct-2025 06:06:56 UTC] PHP Warning:  Undefined array key "estado" in /home/innovat1/public_html/restobar/restaurant_php/public/salas.php on line 78
+[18-Oct-2025 06:06:56 UTC] PHP Warning:  Undefined array key "estado" in /home/innovat1/public_html/restobar/restaurant_php/public/salas.php on line 79
+[18-Oct-2025 06:06:56 UTC] PHP Warning:  Undefined array key "estado" in /home/innovat1/public_html/restobar/restaurant_php/public/salas.php on line 59
+[18-Oct-2025 06:06:56 UTC] PHP Warning:  Undefined array key "estado" in /home/innovat1/public_html/restobar/restaurant_php/public/salas.php on line 60
+[18-Oct-2025 06:06:56 UTC] PHP Warning:  Undefined array key "estado" in /home/innovat1/public_html/restobar/restaurant_php/public/salas.php on line 78
+[18-Oct-2025 06:06:56 UTC] PHP Warning:  Undefined array key "estado" in /home/innovat1/public_html/restobar/restaurant_php/public/salas.php on line 79
+[18-Oct-2025 06:07:01 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'estado' in 'where clause' in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php:9
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php(9): PDO->query()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php on line 9
+[20-Oct-2025 01:56:21 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'estado' in 'where clause' in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php:9
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php(9): PDO->query()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php on line 9
+[20-Oct-2025 01:56:34 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'estado' in 'where clause' in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php:9
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php(9): PDO->query()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/mesas.php on line 9
+[20-Oct-2025 05:01:59 UTC] PHP Warning:  Undefined variable $total in /home/innovat1/public_html/restobar/restaurant_php/public/pedidos.php on line 58
+[20-Oct-2025 05:02:01 UTC] PHP Warning:  Undefined variable $total in /home/innovat1/public_html/restobar/restaurant_php/public/pedidos.php on line 58
+[20-Oct-2025 05:02:03 UTC] PHP Warning:  Undefined variable $total in /home/innovat1/public_html/restobar/restaurant_php/public/pedidos.php on line 58
+[20-Oct-2025 05:02:04 UTC] PHP Warning:  Undefined variable $total in /home/innovat1/public_html/restobar/restaurant_php/public/pedidos.php on line 58
+[20-Oct-2025 05:02:05 UTC] PHP Warning:  Undefined variable $total in /home/innovat1/public_html/restobar/restaurant_php/public/pedidos.php on line 58
+[20-Oct-2025 05:02:06 UTC] PHP Warning:  Undefined variable $total in /home/innovat1/public_html/restobar/restaurant_php/public/pedidos.php on line 58
+[20-Oct-2025 05:02:09 UTC] PHP Warning:  Undefined variable $total in /home/innovat1/public_html/restobar/restaurant_php/public/pedidos.php on line 58
+[20-Oct-2025 05:02:15 UTC] PHP Warning:  Undefined variable $total in /home/innovat1/public_html/restobar/restaurant_php/public/pedidos.php on line 58
+[20-Oct-2025 05:02:20 UTC] PHP Warning:  Undefined variable $total in /home/innovat1/public_html/restobar/restaurant_php/public/pedidos.php on line 58
+[20-Oct-2025 05:02:21 UTC] PHP Warning:  Undefined variable $total in /home/innovat1/public_html/restobar/restaurant_php/public/pedidos.php on line 58
+[20-Oct-2025 05:02:23 UTC] PHP Warning:  Undefined variable $total in /home/innovat1/public_html/restobar/restaurant_php/public/pedidos.php on line 58
+[20-Oct-2025 05:02:24 UTC] PHP Warning:  Undefined variable $total in /home/innovat1/public_html/restobar/restaurant_php/public/pedidos.php on line 58
+[20-Oct-2025 05:10:43 UTC] PHP Fatal error:  Uncaught PDOException: There is no active transaction in /home/innovat1/public_html/restobar/restaurant_php/public/pagar.php:40
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/pagar.php(40): PDO->rollBack()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/pagar.php on line 40
+[20-Oct-2025 05:10:59 UTC] PHP Fatal error:  Uncaught PDOException: There is no active transaction in /home/innovat1/public_html/restobar/restaurant_php/public/pagar.php:40
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/pagar.php(40): PDO->rollBack()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/pagar.php on line 40
+[20-Oct-2025 05:11:01 UTC] PHP Fatal error:  Uncaught PDOException: There is no active transaction in /home/innovat1/public_html/restobar/restaurant_php/public/pagar.php:40
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/pagar.php(40): PDO->rollBack()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/pagar.php on line 40
+[20-Oct-2025 05:13:48 UTC] [pagar.php] SQLSTATE[01000]: Warning: 1265 Data truncated for column 'metodo' at row 1
+[20-Oct-2025 05:14:17 UTC] [pagar.php] There is no active transaction
+[20-Oct-2025 05:24:03 UTC] [pagar.php FIX] SQLSTATE[01000]: Warning: 1265 Data truncated for column 'metodo' at row 1
+[20-Oct-2025 05:24:22 UTC] [pagar.php FIX] SQLSTATE[01000]: Warning: 1265 Data truncated for column 'metodo' at row 1
+[20-Oct-2025 05:24:28 UTC] [pagar.php FIX] SQLSTATE[01000]: Warning: 1265 Data truncated for column 'metodo' at row 1
+[20-Oct-2025 05:25:30 UTC] [pagar.php FIX] SQLSTATE[01000]: Warning: 1265 Data truncated for column 'metodo' at row 1
+[20-Oct-2025 05:26:48 UTC] [pagar.php FIX] SQLSTATE[01000]: Warning: 1265 Data truncated for column 'metodo' at row 1
+[20-Oct-2025 05:26:52 UTC] [pagar.php FIX] SQLSTATE[01000]: Warning: 1265 Data truncated for column 'metodo' at row 1
+[20-Oct-2025 20:57:53 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innovat1_restobar_dbl.usuarios' doesn't exist in /home/innovat1/public_html/restobar/restaurant_php/public/ticket_html.php:15
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/ticket_html.php(15): PDOStatement->execute()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/ticket_html.php on line 15

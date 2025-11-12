@@ -1,0 +1,11 @@
+.mesas-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px}
+.mesas-tab{display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;border:1px solid #2b4c63;background:#0f1f2b;color:#cfe3ff;text-decoration:none}
+.mesas-tab.active{background:#12313f;border-color:#2aa6a6;color:#e8fbff;font-weight:700}
+.mesas-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin-top:10px}
+.mesa-card{background:#0f1520;border:1px solid #2b4c63;border-radius:14px;padding:12px}
+.mesa-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:999px;border:1px solid #2b4c63;background:#102a3a;color:#e8f5ff !important;text-decoration:none !important;font-weight:700}
+.mesa-info{margin-top:8px;font-size:13px;color:#bcd2f5;line-height:1.35}
+.mesa-badge{display:inline-block;margin-top:8px;padding:3px 9px;border-radius:999px;font-size:12px;border:1px solid}
+.mesa-badge.libre{border-color:#2aa76b;background:#092419;color:#c8ffe2}
+.mesa-badge.ocupada{border-color:#d97706;background:#2a1a05;color:#ffd8a8}
+.mesa-badge.listo{border-color:#22c55e;background:#052612;color:#c9ffdd}

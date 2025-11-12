@@ -1,0 +1,27 @@
+
+/* Botones y layout */
+.title-lg{font-weight:800;font-size:18px}
+.totalbox{font-weight:800}
+.pedido-list{background:#0f1520;border:1px solid #29445f;border-radius:12px;padding:8px;max-height:46vh;overflow:auto}
+.pedido-item{display:grid;grid-template-columns:1fr 140px 120px 90px;gap:8px;align-items:center;padding:6px;border-bottom:1px dashed #2b3d55}
+.controls{display:flex;gap:6px;align-items:center}
+.btn-qty{width:32px;height:32px;border-radius:8px;border:1px solid #3c566f;background:#102231;color:#e8f6ff;font-size:18px;line-height:1}
+.btn-del{border:1px solid #8b2b2b;background:#3a1212;color:#ffd8d8;border-radius:8px;height:32px;cursor:pointer}
+.search{width:100%;margin-bottom:8px;padding:8px;border-radius:8px;border:1px solid #304156;background:#0f1520;color:#e6f1ff}
+.cats{background:#0f1520;border:1px solid #304156;border-radius:12px;padding:8px;max-height:40vh;overflow:auto}
+.cats a{display:block;padding:6px 8px;border-radius:8px;color:#cfe3ff;text-decoration:none}
+.cats a.active{background:#163a2b;border:1px solid #2a6}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;align-content:start;max-height:40vh;overflow:auto}
+.prod{background:#112233;border:1px solid #2b3d55;border-radius:10px;padding:10px;text-align:left;cursor:pointer}
+.prod .price{font-size:12px;opacity:.9}
+
+/* Modal pagar */
+.modal.hidden{display:none}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;z-index:1000}
+.modal-card{background:#0f1520;color:#e8f5ff;border:1px solid #2f4858;border-radius:12px;min-width:340px;max-width:520px;padding:12px}
+.modal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.modal-close{border:1px solid #566;border-radius:8px;background:#182634;color:#fff;padding:4px 8px;cursor:pointer}
+.modal-body{max-height:50vh;overflow:auto}
+.modal-foot{display:flex;justify-content:flex-end;gap:8px;margin-top:10px}
+.pay-row{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;align-items:center;margin-top:6px}
+.btn.small{padding:4px 8px;font-size:12px}

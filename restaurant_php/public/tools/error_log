@@ -1,0 +1,5 @@
+[20-Oct-2025 06:04:37 UTC] PHP Fatal error:  Uncaught PDOException: There is no active transaction in /home/innovat1/public_html/restobar/restaurant_php/public/tools/reset_demo.php:21
+Stack trace:
+#0 /home/innovat1/public_html/restobar/restaurant_php/public/tools/reset_demo.php(21): PDO->rollBack()
+#1 {main}
+  thrown in /home/innovat1/public_html/restobar/restaurant_php/public/tools/reset_demo.php on line 21

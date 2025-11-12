@@ -1,0 +1,42 @@
+<style>
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  width: 57mm;
+  height: auto;
+  overflow: hidden;
+}
+
+/* centrado en pantalla */
+@media screen {
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background: #ddd; /* solo vista previa */
+  }
+  .ticket {
+    margin-top: 10px;
+    box-shadow: 0 0 4px rgba(0,0,0,0.3);
+    background: #fff;
+  }
+}
+
+/* impresión 57mm */
+@media print {
+  @page {
+    size: 57mm auto;
+    margin: 0;
+  }
+  body {
+    margin: 0;
+    background: #fff !important;
+  }
+  .ticket {
+    margin: 0 auto;
+    box-shadow: none;
+    border: none;
+  }
+}
+</style>
